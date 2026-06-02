@@ -6,16 +6,28 @@
 }
 
 :root {
-    --color-bg: #0a0a0f;
-    --color-surface: #12121a;
-    --color-border: #1e1e2e;
-    --color-text: #e4e4e7;
-    --color-text-muted: #71717a;
-    --color-primary: #f97316;
-    --color-primary-light: #fb923c;
-    --color-secondary: #3b82f6;
-    --gradient-primary: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #c2410c 100%);
-    --gradient-bg: radial-gradient(ellipse at top, #1a1a2e 0%, #0a0a0f 50%);
+    /* Light blue sky background */
+    --color-bg: #e8f4fc;
+    --color-surface: #ffffff;
+    --color-surface-alt: #f0f7fb;
+    --color-border: #c5dde8;
+    
+    /* Brown natural text colors */
+    --color-text: #4a3728;
+    --color-text-muted: #6b5344;
+    --color-text-light: #8b7355;
+    
+    /* Earthy accent colors */
+    --color-primary: #8b5a2b;
+    --color-primary-light: #a0522d;
+    --color-primary-dark: #6b4423;
+    --color-secondary: #5d8aa8;
+    --color-accent: #7ba05b;
+    
+    /* Natural gradients */
+    --gradient-primary: linear-gradient(135deg, #a0522d 0%, #8b5a2b 50%, #6b4423 100%);
+    --gradient-sky: linear-gradient(180deg, #87ceeb 0%, #b0e0e6 30%, #e8f4fc 100%);
+    --gradient-earth: linear-gradient(135deg, #8b5a2b 0%, #a0522d 100%);
 }
 
 html {
@@ -37,7 +49,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: var(--gradient-bg);
+    background: var(--gradient-sky);
     z-index: -1;
 }
 
@@ -53,8 +65,9 @@ body {
     padding: 1.5rem 3rem;
     z-index: 100;
     backdrop-filter: blur(10px);
-    background: rgba(10, 10, 15, 0.8);
+    background: rgba(255, 255, 255, 0.85);
     border-bottom: 1px solid var(--color-border);
+    box-shadow: 0 2px 10px rgba(139, 90, 43, 0.08);
 }
 
 .nav-brand {
@@ -150,7 +163,7 @@ body {
 
 .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 30px rgba(249, 115, 22, 0.3);
+    box-shadow: 0 10px 30px rgba(139, 90, 43, 0.3);
 }
 
 .btn-secondary {
@@ -182,7 +195,8 @@ body {
     align-items: center;
     gap: 0.75rem;
     animation: float 6s ease-in-out infinite;
-    opacity: 0.8;
+    opacity: 0.9;
+    box-shadow: 0 4px 20px rgba(139, 90, 43, 0.1);
 }
 
 .card-icon {
@@ -244,7 +258,7 @@ body {
 }
 
 .section-dark {
-    background: var(--color-surface);
+    background: var(--color-surface-alt);
     border-top: 1px solid var(--color-border);
     border-bottom: 1px solid var(--color-border);
 }
@@ -262,12 +276,14 @@ body {
     border: 1px solid var(--color-border);
     border-radius: 12px;
     padding: 2rem;
-    transition: transform 0.2s ease, border-color 0.2s ease;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 2px 10px rgba(139, 90, 43, 0.05);
 }
 
 .feature:hover {
     transform: translateY(-4px);
     border-color: var(--color-primary);
+    box-shadow: 0 8px 25px rgba(139, 90, 43, 0.12);
 }
 
 .feature-icon {
@@ -289,7 +305,7 @@ body {
 
 /* Code Block */
 .code-block {
-    background: var(--color-bg);
+    background: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: 8px;
     padding: 1.25rem 1.5rem;
@@ -298,6 +314,7 @@ body {
     color: var(--color-primary);
     margin-bottom: 1.5rem;
     overflow-x: auto;
+    box-shadow: inset 0 1px 3px rgba(139, 90, 43, 0.1);
 }
 
 /* API Status */
@@ -305,7 +322,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
-    background: var(--color-bg);
+    background: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: 20px;
     padding: 0.5rem 1rem;
@@ -316,7 +333,7 @@ body {
 .status-indicator {
     width: 8px;
     height: 8px;
-    background: #fbbf24;
+    background: var(--color-accent);
     border-radius: 50%;
     animation: pulse 2s ease-in-out infinite;
 }

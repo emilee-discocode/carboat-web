@@ -20,9 +20,11 @@ window.addEventListener('scroll', () => {
     const currentScroll = window.pageYOffset;
     
     if (currentScroll > 100) {
-        nav.style.background = 'rgba(10, 10, 15, 0.95)';
+        nav.style.background = 'rgba(255, 255, 255, 0.95)';
+        nav.style.boxShadow = '0 2px 15px rgba(139, 90, 43, 0.12)';
     } else {
-        nav.style.background = 'rgba(10, 10, 15, 0.8)';
+        nav.style.background = 'rgba(255, 255, 255, 0.85)';
+        nav.style.boxShadow = '0 2px 10px rgba(139, 90, 43, 0.08)';
     }
     
     lastScroll = currentScroll;
@@ -52,5 +54,5 @@ document.querySelectorAll('.section').forEach(section => {
 });
 
 // Console easter egg
-console.log('%c carboat.org ', 'background: linear-gradient(135deg, #f97316, #ea580c); color: white; font-size: 20px; padding: 10px 20px; border-radius: 4px;');
-console.log('%cPowered by Cloudflare', 'color: #f97316; font-size: 12px;');
+console.log('%c carboat.org ', 'background: linear-gradient(135deg, #a0522d, #8b5a2b); color: white; font-size: 20px; padding: 10px 20px; border-radius: 4px;');
+console.log('%cPowered by Cloudflare', 'color: #8b5a2b; font-size: 12px;');
